@@ -54,7 +54,7 @@ function displayApi() {
             <i class="fas fa-star-half-alt"></i></div
         ></span>
         <h3>
-          <a onclick="openDetails(${i})"  href="./../product-details.html">${dataApi[i].title}</a>
+          <a onclick="openDetails(${i})"  href="./product-details.html">${dataApi[i].title}</a>
         </h3>
         <div class="d-flex">
           <p>$${dataApi[i].price} <span> ${dataApi[i].price_before}</span></p>
